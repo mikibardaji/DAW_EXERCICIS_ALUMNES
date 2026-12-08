@@ -1,6 +1,6 @@
 # Exercici de Programació Orientada a Objectes (POO)
 
-A partir del projecte base pujat a la plataforma, realitza les següents tasques:
+A partir del [projecte](A3-PlenarGots.zip) base pujat a la plataforma, realitza les següents tasques:
 
 ## 1. Modificacions a la classe `Got`
 * **Mètode per omplir:** Crea un mètode que permeti afegir líquid al got. La quantitat de líquid s'ha de passar com a **paràmetre d'entrada**.
