@@ -4,7 +4,7 @@
  */
 package ampollesgots;
 
-import MaquinaPlenarGots.Botella;
+import MaquinaPlenarGots.Botella; 
 import MaquinaPlenarGots.Got;
 import java.util.Scanner;
 
