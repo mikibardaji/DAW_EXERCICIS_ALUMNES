@@ -95,4 +95,4 @@ public class TeoriaPOOAmpollesGots {
         System.out.println("getliquidoactual " + glass.getLiquidoactual());
     }
 }
-s
+
