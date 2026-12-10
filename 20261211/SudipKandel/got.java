@@ -68,21 +68,23 @@ public class got {
     }
 
     // Añadir liquido al got
-    public void afegirLiquid(int ml)
+    public int afegirLiquid(int ml)
+{
+    this.liquidoactual += ml;
+
+    if (this.liquidoactual > Micapacidadtotal)
     {
-        if (liquidoactual + ml > Micapacidadtotal)
-        {
-            liquidoactual = Micapacidadtotal;
-        }
-        else
-        {
-            liquidoactual = liquidoactual + ml;
-        }
+        this.liquidoactual = Micapacidadtotal;
     }
 
-    // Comprobar si el got esta lleno
+    return this.liquidoactual;
+}
+
+// Comprobar si el got esta lleno
     public boolean gotPle()
     {
-        return (liquidoactual >= Micapacidadtotal);
+    return this.liquidoactual >= Micapacidadtotal;
     }
+
+    
 }
