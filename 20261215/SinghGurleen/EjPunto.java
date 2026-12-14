@@ -1,0 +1,55 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ */
+
+package classe.EjPunto;
+
+/**
+ *
+ * @author gurleen
+ */
+public class EjPunto {
+
+    public static void main(String[] args) {
+
+
+        Punto p1 = new Punto(5, 0);
+        Punto p2 = new Punto(10, 10);
+        Punto p3 = new Punto(-3, 7);
+
+        p1.imprime();
+        p2.imprime();
+        p3.imprime();
+
+        p1.setX(8);
+        p1.setY(4);
+
+        p2.setX(7);
+        p2.setY(20);
+
+        p3.setX(2);
+        p3.setY(5);
+
+        p1.imprime();
+        p2.imprime();
+        p3.imprime();
+
+        p1.setXY(5, 0);
+        p2.setXY(10, 10);
+        p3.setXY(-3, 7);
+
+        p1.desplaza(2, 5);
+        p2.desplaza(-4, 3);
+        p3.desplaza(6, -2);
+
+        p1.imprime();
+        p2.imprime();
+        p3.imprime();
+
+        System.out.println("X de p1: " + p1.getX());
+        System.out.println("Y de p1: " + p1.getY());
+
+        System.out.println("Distancia p1 y p2: " + p1.distancia(p2));
+        System.out.println("Distancia p2 y p3: " + p2.distancia(p3));
+    }
+}
