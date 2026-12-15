@@ -44,7 +44,11 @@ public class Punto {
     // Distància euclidiana, arrodonida perquè l'enunciat demana un int
     public int distancia(Punto p) {
         int dx = p.x - x;
+        //int dx = this.getX() - p.getX();
         int dy = p.y - y;
+        //int dy = this.getY() - p.getY();        
+        //dx= dxX * dx;
+        //dx= dxY = dy
         return (int) Math.round(Math.sqrt(dx * dx + dy * dy));
     }
 }
