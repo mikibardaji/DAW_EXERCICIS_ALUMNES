@@ -1,12 +1,12 @@
+package Carpeta;
+
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package puntos;
-
 /**
  *
- * @author adamg
+ * @author aer5219
  */
 public class Punto {
 
@@ -48,15 +48,16 @@ public class Punto {
         y += dy;
     }
 
-    public int distancia(Punto p) {
+    public double distancia(Punto p) {
         int dx = p.x - x;
         int dy = p.y - y;
-        int d = 0;
+        
+        dx = dx * dx;
+        dy = dy * dy;
 
-        while (d * d <= dx * dx + dy * dy) {
-            d++;
-        }
+        double suma = dx + dy;
+        double distancia = Math.sqrt(suma);
 
-        return d - 1;
+        return distancia;
     }
 }
