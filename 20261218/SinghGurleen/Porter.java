@@ -15,13 +15,13 @@ public class Porter {
 
     private String nom;
     private int reflexosMinims;
-    private Direccio direccioLlançament;
+    private Direccio direccioLlancament;
 
     // Constructor basic
     public Porter(String nom) {
         this.nom = nom;
         this.reflexosMinims = 50;
-        this.direccioLlançament = Direccio.CENTRE;
+        this.direccioLlancament = Direccio.CENTRE;
     }
 
     public Porter(String nom, int reflexosMinims, Direccio direccioLlancament) {
@@ -35,8 +35,7 @@ public class Porter {
 
         reflexosMinims += 3;
 
-        if (reflexosMinims > 75) {
-            reflexosMinims = 75;
+        if (reflexosMinims > 75) { reflexosMinims = 75);
         }
 
         System.out.println(no + " entrena els reflexos. Nou minim: "+ reflexosMinims);
@@ -74,7 +73,7 @@ public class Porter {
         return reflexosMinims;
     }
 
-    public Direccio getDireccioLlançament() {
+    public Direccio getDireccioLlancament() {
         return direccioLlancament;
     }
 
@@ -87,7 +86,7 @@ public class Porter {
         }
     }
 
-    public void setDireccioLlançament(Direccio direccio) {
+    public void setDireccioLlancament(Direccio direccio) {
         this.direccioLlancament = direccio;
     }
 }
