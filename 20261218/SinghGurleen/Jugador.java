@@ -35,20 +35,17 @@ public class Jugador {
 
         potenciaMinima += 10;
 
-        if (potenciaMinima > 80) {
-            potenciaMinima = 80;
+        if (potenciaMinima > 80) { potenciaMinima = 80;
         }
 
-        System.out.println(nom + " entrena. Potencia minima: "
-                + potenciaMinima);
+        System.out.println(nom + " entrena. Potencia minima: " + potenciaMinima);
     }
 
     public int xutar() {
 
         Random random = new Random();
 
-        int forca = random.nextInt(101 - potenciaMinima)
-                + potenciaMinima;
+        int forca = random.nextInt(101 - potenciaMinima) + potenciaMinima;
 
         System.out.println(nom + " xuta a [" + direccioXut + "] amb força " + forca);
 
@@ -69,9 +66,10 @@ public class Jugador {
 
     public void setPotenciaMinima(int potenciaMinima) {
 
-        if (potenciaMinima >= 1 && potenciaMinima <= 80) {
-            this.potenciaMinima = potenciaMinima;
-        } else {
+        if (potenciaMinima >= 1 && potenciaMinima <= 80) { this.potenciaMinima = potenciaMinima;
+        } 
+        else 
+        {
             throw new IllegalArgumentException("La potencia ha d'estar entre 1 i 80");
         }
     }
