@@ -50,8 +50,7 @@ public class Jugador {
         int forca = random.nextInt(101 - potenciaMinima)
                 + potenciaMinima;
 
-        System.out.println(nom + " xuta a [" + direccioXut
-                + "] amb força " + forca);
+        System.out.println(nom + " xuta a [" + direccioXut + "] amb força " + forca);
 
         return forca;
     }
