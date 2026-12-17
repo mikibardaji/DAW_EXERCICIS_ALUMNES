@@ -32,7 +32,7 @@ public class Main {
 
             jugador.entrenar();
 
-            System.out.println("Cap a on vols xutar? + "(esquerra / centre / dreta): ");
+            System.out.println("Cap a on vols xutar?" + "(esquerra / centre / dreta): ");
 
             String resposta = teclat.nextLine().toUpperCase();
 
