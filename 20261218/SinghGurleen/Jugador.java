@@ -72,8 +72,7 @@ public class Jugador {
         if (potenciaMinima >= 1 && potenciaMinima <= 80) {
             this.potenciaMinima = potenciaMinima;
         } else {
-            throw new IllegalArgumentException(
-                    "La potencia ha d'estar entre 1 i 80");
+            throw new IllegalArgumentException("La potencia ha d'estar entre 1 i 80");
         }
     }
 
