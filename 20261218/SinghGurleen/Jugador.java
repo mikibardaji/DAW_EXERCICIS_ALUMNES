@@ -23,8 +23,7 @@ public class Jugador {
         this.direccioXut = Direccio.ESQUERRA;
     }
 
-    public Jugador(String nom, int potenciaMinima,
-                   Direccio direccioXut) {
+    public Jugador(String nom, int potenciaMinima, Direccio direccioXut) {
 
         this.nom = nom;
         setPotenciaMinima(potenciaMinima);
