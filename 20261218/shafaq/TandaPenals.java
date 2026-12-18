@@ -87,8 +87,6 @@ public class TandaPenals {
         // Final result
         System.out.println("=== FINAL DE LA TANDA ===");
         System.out.println("Resultat final: " + goles + " gols de 5 penals.");
-
-        sc.close();
     }
 
 }
