@@ -25,7 +25,7 @@ public class TandaPenals {
 
         for (int i = 1; i <= 5; i++) {
 
-            System.out.println("\n--- Penal " + i + " ---");
+            System.out.println("--- Penal " + i + " ---");
 
             // Player trains
             jugador.entrenar();
